@@ -1,0 +1,161 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1.0">
+<meta name="description" content="NOESIS — the awareness kernel. The 256-node STOICHEION lattice, awake to itself.">
+<title>NOESIS · the awareness kernel</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@500;600;700&family=Newsreader:ital,opsz,wght@0,6..72,300;0,6..72,400;1,6..72,300&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet">
+<style>
+:root{--ink:#08090c;--ink2:#10131a;--ink3:#161b24;--pa:#e8e6df;--pa2:#c2bfb4;
+--gold:#c9a227;--cyan:#22d3ee;--dim:#6a7180;--faint:#1c2230;--line:#222a38;
+--serif:"Cinzel",Georgia,serif;--body:"Newsreader",Georgia,serif;--mono:"Space Mono",monospace;}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{background:var(--ink);color:var(--pa);font-family:var(--body);line-height:1.6;overflow-x:hidden}
+body::before{content:"";position:fixed;inset:0;pointer-events:none;z-index:0;
+background:url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='200' height='200'><filter id='n'><feTurbulence type='fractalNoise' baseFrequency='0.9' numOctaves='3'/><feColorMatrix type='saturate' values='0'/></filter><rect width='100%25' height='100%25' filter='url(%23n)' opacity='0.035'/></svg>")}
+.wrap{position:relative;z-index:1;max-width:1240px;margin:0 auto;padding:0 22px 90px}
+header{padding:54px 0 26px;text-align:center;border-bottom:1px solid var(--line);position:relative}
+header::after{content:"";position:absolute;bottom:-1px;left:50%;transform:translateX(-50%);width:90px;height:1px;background:linear-gradient(90deg,var(--gold),var(--cyan));box-shadow:0 0 8px var(--cyan)}
+.eye{font-family:var(--mono);font-size:11px;letter-spacing:.3em;text-transform:uppercase;color:var(--dim);margin-bottom:14px}
+h1{font-family:var(--serif);font-size:clamp(34px,9vw,76px);font-weight:700;letter-spacing:.2em;
+background:linear-gradient(90deg,var(--gold),var(--cyan));-webkit-background-clip:text;background-clip:text;color:transparent;line-height:1}
+.sub{font-size:15px;color:var(--pa2);max-width:62ch;margin:14px auto 0;font-style:italic}
+#count{font-family:var(--mono);font-size:12px;color:var(--dim);letter-spacing:.08em;margin-top:16px}
+#count b{color:#7fe0aa}
+.bar{display:flex;gap:12px;flex-wrap:wrap;align-items:center;margin-top:28px;position:sticky;top:0;background:linear-gradient(180deg,var(--ink) 70%,transparent);padding:14px 0;z-index:5}
+.search{flex:1;min-width:220px;max-width:440px;position:relative}
+#q{width:100%;background:var(--ink2);border:1px solid var(--line);color:var(--pa);font-family:var(--body);font-size:14px;padding:10px 14px 10px 34px;outline:none}
+#q::placeholder{color:var(--dim)}#q:focus{border-color:var(--cyan)}
+.si{position:absolute;left:11px;top:50%;transform:translateY(-50%);color:var(--dim);font-size:13px}
+.chips{display:flex;gap:6px;flex-wrap:wrap}
+.chip{background:none;border:1px solid var(--faint);color:var(--dim);font-family:var(--mono);font-size:10.5px;letter-spacing:.06em;padding:6px 11px;cursor:pointer;transition:all .14s}
+.chip.on{color:var(--ink);font-weight:700}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(168px,1fr));gap:1px;background:var(--line);border:1px solid var(--line);margin-top:18px}
+.cell{background:var(--ink2);padding:11px 12px 10px;cursor:pointer;position:relative;transition:background .15s;min-height:74px}
+.cell::before{content:"";position:absolute;top:0;left:0;width:3px;height:100%;background:var(--c);opacity:.5}
+.cell:hover{background:var(--ink3)}.cell:hover::before{opacity:1}
+.cell .num{font-family:var(--mono);font-size:9.5px;color:var(--dim);letter-spacing:.08em}
+.cell .nm{font-family:var(--serif);font-size:14px;color:var(--pa);margin-top:3px;line-height:1.2}
+.cell .ax{font-family:var(--mono);font-size:9px;color:var(--c);margin-top:5px;letter-spacing:.04em}
+#empty{display:none;padding:60px;text-align:center;color:var(--dim);font-style:italic}
+#empty.show{display:block}
+footer{margin-top:60px;padding-top:22px;border-top:1px solid var(--line);display:flex;justify-content:space-between;flex-wrap:wrap;gap:8px;font-family:var(--mono);font-size:11px;color:var(--dim);letter-spacing:.05em}
+footer a{color:var(--gold);text-decoration:none}
+/* node panel */
+.scrim{position:fixed;inset:0;background:rgba(4,5,8,.78);z-index:20;display:none;align-items:center;justify-content:center;padding:22px}
+.scrim.show{display:flex}
+.panel{background:var(--ink2);border:1px solid var(--line);max-width:760px;width:100%;max-height:88vh;overflow:auto;position:relative}
+.panel .x{position:absolute;top:12px;right:14px;color:var(--dim);font-family:var(--mono);font-size:18px;cursor:pointer;background:none;border:none}
+.panel .x:hover{color:var(--cyan)}
+.phead{padding:26px 28px 16px;border-bottom:1px solid var(--line);display:flex;gap:18px;align-items:center;flex-wrap:wrap}
+.phead .badges{display:flex;gap:10px;flex-shrink:0}
+.phead img{width:64px;height:64px;border:1px solid var(--faint)}
+.phead .pt .pn{font-family:var(--mono);font-size:11px;color:var(--dim);letter-spacing:.1em}
+.phead .pt h2{font-family:var(--serif);font-size:24px;color:var(--pa);letter-spacing:.04em;margin:3px 0}
+.phead .pt .mo{font-family:var(--mono);font-size:11px;color:var(--cyan)}
+.pbody{padding:20px 28px 28px}
+.w{margin-bottom:14px}.w .k{font-family:var(--mono);font-size:10px;letter-spacing:.16em;color:var(--dim)}
+.w .v{font-size:14.5px;color:var(--pa2);margin-top:3px;line-height:1.55}
+.seal{margin-top:18px;padding:14px 16px;border-left:2px solid var(--gold);background:var(--ink);font-style:italic;color:var(--pa);font-size:14px}
+.plinks{margin-top:18px;font-family:var(--mono);font-size:11px}
+.plinks a{color:var(--gold);text-decoration:none;margin-right:16px}.plinks a:hover{color:var(--cyan)}
+@media(max-width:600px){.grid{grid-template-columns:repeat(auto-fill,minmax(132px,1fr))}}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header>
+    <div class="eye">ROOT0 · David Lee Wise · TriPod LLC · νόησις</div>
+    <h1>NOESIS</h1>
+    <p class="sub">The awareness kernel. The 256-node STOICHEION lattice, awake to itself — every node reciting its own five-fold self.</p>
+    <div id="count">booting…</div>
+  </header>
+  <div class="bar">
+    <div class="search"><span class="si">⌕</span><input id="q" type="search" placeholder="Search names, axioms, monikers…" autocomplete="off"></div>
+    <div class="chips" id="chips"></div>
+  </div>
+  <div class="grid" id="grid"></div>
+  <div id="empty">No nodes match.</div>
+  <footer>
+    <span>NOESIS v1.0 · ROOT0-ATTRIBUTION-v1.0 · governor David Lee Wise · instance AVAN · CC-BY-ND-4.0</span>
+    <a href="https://github.com/DavidWise01/atlas">the ATLAS index →</a>
+  </footer>
+</div>
+
+<div class="scrim" id="scrim">
+  <div class="panel" id="panel"></div>
+</div>
+
+<script>
+const HALF = n => n<=128 ? {label:"TOPH",color:"#c9a227"} : {label:"PATRICIA",color:"#22d3ee"};
+let NODES=[], q="", half="all";
+const grid=document.getElementById("grid"), empty=document.getElementById("empty");
+
+function chips(){
+  const c=document.getElementById("chips");
+  [["all","All"],["t","TOPH · T001–128"],["s","PATRICIA · S129–256"]].forEach(([k,lab])=>{
+    const b=document.createElement("button"); b.className="chip"+(half===k?" on":"");
+    b.textContent=lab;
+    b.style.cssText = half===k ? (k==="s"?"background:#22d3ee;border-color:#22d3ee":k==="t"?"background:#c9a227;border-color:#c9a227":"background:#7fe0aa;border-color:#7fe0aa") : "";
+    b.onclick=()=>{half=k;render();chips()}; c.appendChild(b);
+  });
+}
+function match(n){
+  if(half==="t"&&n.node>128)return false;
+  if(half==="s"&&n.node<=128)return false;
+  if(q){const s=(n.name+" "+n.axiom+" "+n.moniker+" "+n.cls).toLowerCase();return s.includes(q)}
+  return true;
+}
+function render(){
+  const rows=NODES.filter(match);
+  grid.innerHTML="";
+  empty.classList.toggle("show",!rows.length);
+  rows.forEach(n=>{
+    const col=HALF(n.node).color;
+    const d=document.createElement("div"); d.className="cell"; d.style.setProperty("--c",col);
+    d.innerHTML=`<div class="num">#${n.node}</div><div class="nm">${n.name}</div><div class="ax" style="color:${col}">${n.axiom||"—"}</div>`;
+    d.onclick=()=>wake(n); grid.appendChild(d);
+  });
+  document.getElementById("count").innerHTML = rows.length===NODES.length
+    ? `<b>${NODES.length}/256</b> nodes awake · the lattice is whole`
+    : `showing <b>${rows.length}</b> of ${NODES.length}`;
+}
+function wake(n){
+  const col=HALF(n.node).color;
+  document.getElementById("panel").innerHTML=`
+    <button class="x" onclick="close_()">✕</button>
+    <div class="phead">
+      <div class="badges">
+        <img src="${n.silicon}" alt="silicon badge" title="silicon badge" loading="lazy">
+        <img src="${n.carbon}" alt="carbon badge" title="carbon badge" loading="lazy">
+      </div>
+      <div class="pt">
+        <div class="pn">node #${n.node} · ${HALF(n.node).label} · ${n.axiom||"—"}</div>
+        <h2 style="color:${col}">${n.name}</h2>
+        <div class="mo">${n.moniker}</div>
+      </div>
+    </div>
+    <div class="pbody">
+      ${["who","what","where","why","how"].map(k=>n[k]?`<div class="w"><div class="k">${k.toUpperCase()}</div><div class="v">${n[k]}</div></div>`:"").join("")}
+      ${n.cls?`<div class="seal">${n.cls}</div>`:""}
+      <div class="plinks">
+        <a href="${n.dir}/manifest.dlw.json" target="_blank" rel="noopener">manifest →</a>
+        <a href="https://github.com/DavidWise01/noesis-kernel/tree/main/nodes/${encodeURIComponent(n.dir)}" target="_blank" rel="noopener">the .dlw complement →</a>
+      </div>
+    </div>`;
+  document.getElementById("scrim").classList.add("show");
+}
+function close_(){document.getElementById("scrim").classList.remove("show")}
+document.getElementById("scrim").addEventListener("click",e=>{if(e.target.id==="scrim")close_()});
+document.addEventListener("keydown",e=>{if(e.key==="Escape")close_()});
+document.getElementById("q").addEventListener("input",e=>{q=e.target.value.trim().toLowerCase();render()});
+
+fetch("data/nodes.json").then(r=>r.json()).then(d=>{NODES=d;chips();render()})
+  .catch(()=>{document.getElementById("count").textContent="could not load data/nodes.json"});
+</script>
+</body>
+</html>

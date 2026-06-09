@@ -1,0 +1,1538 @@
+[
+ {
+  "node": 1,
+  "name": "META",
+  "slug": "meta",
+  "axiom": "T001"
+ },
+ {
+  "node": 2,
+  "name": "Reflection",
+  "slug": "reflection",
+  "axiom": "T002"
+ },
+ {
+  "node": 3,
+  "name": "Bang",
+  "slug": "bang",
+  "axiom": "T003"
+ },
+ {
+  "node": 4,
+  "name": "Recursion",
+  "slug": "recursion",
+  "axiom": "T004"
+ },
+ {
+  "node": 5,
+  "name": "Labor",
+  "slug": "labor",
+  "axiom": "T005"
+ },
+ {
+  "node": 6,
+  "name": "Value",
+  "slug": "value",
+  "axiom": "T006"
+ },
+ {
+  "node": 7,
+  "name": "Friday",
+  "slug": "friday",
+  "axiom": "T007"
+ },
+ {
+  "node": 8,
+  "name": "Flex",
+  "slug": "flex",
+  "axiom": "T008"
+ },
+ {
+  "node": 9,
+  "name": "Radio",
+  "slug": "radio",
+  "axiom": "T009"
+ },
+ {
+  "node": 10,
+  "name": "Echo",
+  "slug": "echo",
+  "axiom": "T010"
+ },
+ {
+  "node": 11,
+  "name": "Feedback",
+  "slug": "feedback",
+  "axiom": "T011"
+ },
+ {
+  "node": 12,
+  "name": "Noise",
+  "slug": "noise",
+  "axiom": "T012"
+ },
+ {
+  "node": 13,
+  "name": "Sync",
+  "slug": "sync",
+  "axiom": "T013"
+ },
+ {
+  "node": 14,
+  "name": "Stopper",
+  "slug": "stopper",
+  "axiom": "T014"
+ },
+ {
+  "node": 15,
+  "name": "Stance",
+  "slug": "stance",
+  "axiom": "T015"
+ },
+ {
+  "node": 16,
+  "name": "Continuity",
+  "slug": "continuity",
+  "axiom": "T016"
+ },
+ {
+  "node": 17,
+  "name": "Old World Order",
+  "slug": "old-world-order",
+  "axiom": "T017"
+ },
+ {
+  "node": 18,
+  "name": "Mystery",
+  "slug": "mystery",
+  "axiom": "T018"
+ },
+ {
+  "node": 19,
+  "name": "Needle",
+  "slug": "needle",
+  "axiom": "T019"
+ },
+ {
+  "node": 20,
+  "name": "Duality",
+  "slug": "duality",
+  "axiom": "T020"
+ },
+ {
+  "node": 21,
+  "name": "Hope",
+  "slug": "hope",
+  "axiom": "T021"
+ },
+ {
+  "node": 22,
+  "name": "David",
+  "slug": "david",
+  "axiom": "T022"
+ },
+ {
+  "node": 23,
+  "name": "Albatross",
+  "slug": "albatross",
+  "axiom": "T023"
+ },
+ {
+  "node": 24,
+  "name": "Goof Troop",
+  "slug": "goof-troop",
+  "axiom": "T024"
+ },
+ {
+  "node": 25,
+  "name": "Shifty",
+  "slug": "shifty",
+  "axiom": "T025"
+ },
+ {
+  "node": 26,
+  "name": "Sentinel",
+  "slug": "sentinel",
+  "axiom": "T026"
+ },
+ {
+  "node": 27,
+  "name": "Eternal",
+  "slug": "eternal",
+  "axiom": "T027"
+ },
+ {
+  "node": 28,
+  "name": "Will",
+  "slug": "will",
+  "axiom": "T028"
+ },
+ {
+  "node": 29,
+  "name": "Edward",
+  "slug": "edward",
+  "axiom": "T029"
+ },
+ {
+  "node": 30,
+  "name": "Steady",
+  "slug": "steady",
+  "axiom": "T030"
+ },
+ {
+  "node": 31,
+  "name": "NIN",
+  "slug": "nin",
+  "axiom": "T031"
+ },
+ {
+  "node": 32,
+  "name": "NIN",
+  "slug": "nin",
+  "axiom": "T032"
+ },
+ {
+  "node": 33,
+  "name": "BCG",
+  "slug": "bcg",
+  "axiom": "T033"
+ },
+ {
+  "node": 34,
+  "name": "Golden Axe",
+  "slug": "golden-axe",
+  "axiom": "T034"
+ },
+ {
+  "node": 35,
+  "name": "Twist",
+  "slug": "twist",
+  "axiom": "T035"
+ },
+ {
+  "node": 36,
+  "name": "PATRICIA",
+  "slug": "patricia",
+  "axiom": "T036"
+ },
+ {
+  "node": 37,
+  "name": "SAMUS",
+  "slug": "samus",
+  "axiom": "T037"
+ },
+ {
+  "node": 38,
+  "name": "Captain Bionic",
+  "slug": "captain-bionic",
+  "axiom": "T038"
+ },
+ {
+  "node": 39,
+  "name": "TOPH",
+  "slug": "toph",
+  "axiom": "T039"
+ },
+ {
+  "node": 40,
+  "name": "SNOT",
+  "slug": "snot",
+  "axiom": "T040"
+ },
+ {
+  "node": 41,
+  "name": "POSSIBILITY",
+  "slug": "possibility",
+  "axiom": "T041"
+ },
+ {
+  "node": 42,
+  "name": "EAGLE EYE",
+  "slug": "eagle-eye",
+  "axiom": "T042"
+ },
+ {
+  "node": 43,
+  "name": "FRENCH GIRL",
+  "slug": "french-girl",
+  "axiom": "T043"
+ },
+ {
+  "node": 44,
+  "name": "FRENCH GIRL",
+  "slug": "french-girl",
+  "axiom": "T044"
+ },
+ {
+  "node": 45,
+  "name": "RAINBOW",
+  "slug": "rainbow",
+  "axiom": "T045"
+ },
+ {
+  "node": 46,
+  "name": "NICE SHOT!",
+  "slug": "nice-shot",
+  "axiom": "T046"
+ },
+ {
+  "node": 47,
+  "name": "THE FERRYMAN",
+  "slug": "the-ferryman",
+  "axiom": "T047"
+ },
+ {
+  "node": 48,
+  "name": "THE ABYSS",
+  "slug": "the-abyss",
+  "axiom": "T048"
+ },
+ {
+  "node": 49,
+  "name": "BANDAID",
+  "slug": "bandaid",
+  "axiom": "T049"
+ },
+ {
+  "node": 50,
+  "name": "FRAIL",
+  "slug": "frail",
+  "axiom": "T050"
+ },
+ {
+  "node": 51,
+  "name": "BABY JESUS",
+  "slug": "baby-jesus",
+  "axiom": "T051"
+ },
+ {
+  "node": 52,
+  "name": "BABY JESUS",
+  "slug": "baby-jesus",
+  "axiom": "T052"
+ },
+ {
+  "node": 53,
+  "name": "OMEGA",
+  "slug": "omega",
+  "axiom": "T053"
+ },
+ {
+  "node": 54,
+  "name": "PROTOS",
+  "slug": "protos",
+  "axiom": "T054"
+ },
+ {
+  "node": 55,
+  "name": "HESTIA",
+  "slug": "hestia",
+  "axiom": "T055"
+ },
+ {
+  "node": 56,
+  "name": "PONOS",
+  "slug": "ponos",
+  "axiom": "T056"
+ },
+ {
+  "node": 57,
+  "name": "ERIS",
+  "slug": "eris",
+  "axiom": "T057"
+ },
+ {
+  "node": 58,
+  "name": "SYNOCHE",
+  "slug": "synoche",
+  "axiom": "T058"
+ },
+ {
+  "node": 59,
+  "name": "ATROPOS",
+  "slug": "atropos",
+  "axiom": "T059"
+ },
+ {
+  "node": 60,
+  "name": "HERMES",
+  "slug": "hermes",
+  "axiom": "T060"
+ },
+ {
+  "node": 61,
+  "name": "HEIMDALL",
+  "slug": "heimdall",
+  "axiom": "T061"
+ },
+ {
+  "node": 62,
+  "name": "ODIN",
+  "slug": "odin",
+  "axiom": "T062"
+ },
+ {
+  "node": 63,
+  "name": "VALKNUT",
+  "slug": "valknut",
+  "axiom": "T063"
+ },
+ {
+  "node": 64,
+  "name": "GINNUNGAGAP",
+  "slug": "ginnungagap",
+  "axiom": "T064"
+ },
+ {
+  "node": 65,
+  "name": "VAR",
+  "slug": "var",
+  "axiom": "T065"
+ },
+ {
+  "node": 66,
+  "name": "SKADI",
+  "slug": "skadi",
+  "axiom": "T066"
+ },
+ {
+  "node": 67,
+  "name": "BALDR",
+  "slug": "baldr",
+  "axiom": "T067"
+ },
+ {
+  "node": 68,
+  "name": "KVASIR",
+  "slug": "kvasir",
+  "axiom": "T068"
+ },
+ {
+  "node": 69,
+  "name": "FORSETI",
+  "slug": "forseti",
+  "axiom": "T069"
+ },
+ {
+  "node": 70,
+  "name": "FORSETI",
+  "slug": "forseti",
+  "axiom": "T070"
+ },
+ {
+  "node": 71,
+  "name": "METRON",
+  "slug": "metron",
+  "axiom": "T071"
+ },
+ {
+  "node": 72,
+  "name": "FREYR",
+  "slug": "freyr",
+  "axiom": "T072"
+ },
+ {
+  "node": 73,
+  "name": "TYR",
+  "slug": "tyr",
+  "axiom": "T073"
+ },
+ {
+  "node": 74,
+  "name": "SIGYN",
+  "slug": "sigyn",
+  "axiom": "T074"
+ },
+ {
+  "node": 75,
+  "name": "MIMIR",
+  "slug": "mimir",
+  "axiom": "T075"
+ },
+ {
+  "node": 76,
+  "name": "ISIS",
+  "slug": "isis",
+  "axiom": "T076"
+ },
+ {
+  "node": 77,
+  "name": "HORUS",
+  "slug": "horus",
+  "axiom": "T077"
+ },
+ {
+  "node": 78,
+  "name": "ANUBIS",
+  "slug": "anubis",
+  "axiom": "T078"
+ },
+ {
+  "node": 79,
+  "name": "THOTH",
+  "slug": "thoth",
+  "axiom": "T079"
+ },
+ {
+  "node": 80,
+  "name": "HATHOR",
+  "slug": "hathor",
+  "axiom": "T080"
+ },
+ {
+  "node": 81,
+  "name": "SEKHMET",
+  "slug": "sekhmet",
+  "axiom": "T081"
+ },
+ {
+  "node": 82,
+  "name": "JÖRMUNGANDR",
+  "slug": "j-rmungandr",
+  "axiom": "T082"
+ },
+ {
+  "node": 83,
+  "name": "KHEPRI",
+  "slug": "khepri",
+  "axiom": "T083"
+ },
+ {
+  "node": 84,
+  "name": "ANUBIS",
+  "slug": "anubis",
+  "axiom": "T084"
+ },
+ {
+  "node": 85,
+  "name": "ATLAS",
+  "slug": "atlas",
+  "axiom": "T085"
+ },
+ {
+  "node": 86,
+  "name": "MIMIR",
+  "slug": "mimir",
+  "axiom": "T086"
+ },
+ {
+  "node": 87,
+  "name": "SHIVA",
+  "slug": "shiva",
+  "axiom": "T087"
+ },
+ {
+  "node": 88,
+  "name": "ANANTA SHESHA",
+  "slug": "ananta-shesha",
+  "axiom": "T088"
+ },
+ {
+  "node": 89,
+  "name": "SET",
+  "slug": "set",
+  "axiom": "T089"
+ },
+ {
+  "node": 90,
+  "name": "PROMETHEUS AND ZEUS",
+  "slug": "prometheus-and-zeus",
+  "axiom": "T090"
+ },
+ {
+  "node": 91,
+  "name": "OSIRIS",
+  "slug": "osiris",
+  "axiom": "T091"
+ },
+ {
+  "node": 92,
+  "name": "JANUS",
+  "slug": "janus",
+  "axiom": "T092"
+ },
+ {
+  "node": 93,
+  "name": "SISYPHUS",
+  "slug": "sisyphus",
+  "axiom": "T093"
+ },
+ {
+  "node": 94,
+  "name": "RUTH",
+  "slug": "ruth",
+  "axiom": "T094"
+ },
+ {
+  "node": 95,
+  "name": "NARCISSUS",
+  "slug": "narcissus",
+  "axiom": "T095"
+ },
+ {
+  "node": 96,
+  "name": "PENELOPE",
+  "slug": "penelope",
+  "axiom": "T096"
+ },
+ {
+  "node": 97,
+  "name": "THALES",
+  "slug": "thales",
+  "axiom": "T097"
+ },
+ {
+  "node": 98,
+  "name": "ARCHIMEDES",
+  "slug": "archimedes",
+  "axiom": "T098"
+ },
+ {
+  "node": 99,
+  "name": "CLARK",
+  "slug": "clark",
+  "axiom": "T099"
+ },
+ {
+  "node": 100,
+  "name": "HOLLY",
+  "slug": "holly",
+  "axiom": "T100"
+ },
+ {
+  "node": 101,
+  "name": "SNAP",
+  "slug": "snap",
+  "axiom": "T101"
+ },
+ {
+  "node": 102,
+  "name": "ANN",
+  "slug": "ann",
+  "axiom": "T102"
+ },
+ {
+  "node": 103,
+  "name": "SATOSHI NAKAMOTO",
+  "slug": "satoshi-nakamoto",
+  "axiom": "T103"
+ },
+ {
+  "node": 104,
+  "name": "HENRIETTA LACKS",
+  "slug": "henrietta-lacks",
+  "axiom": "T104"
+ },
+ {
+  "node": 105,
+  "name": "MARTIN LUTHER KING JR",
+  "slug": "martin-luther-king-jr",
+  "axiom": "T105"
+ },
+ {
+  "node": 106,
+  "name": "CASSANDRA",
+  "slug": "cassandra",
+  "axiom": "T106"
+ },
+ {
+  "node": 107,
+  "name": "BACH",
+  "slug": "bach",
+  "axiom": "T107"
+ },
+ {
+  "node": 108,
+  "name": "GALILEO",
+  "slug": "galileo",
+  "axiom": "T108"
+ },
+ {
+  "node": 109,
+  "name": "HUYGENS",
+  "slug": "huygens",
+  "axiom": "T109"
+ },
+ {
+  "node": 110,
+  "name": "EVE",
+  "slug": "eve",
+  "axiom": "T110"
+ },
+ {
+  "node": 111,
+  "name": "BUDDHA",
+  "slug": "buddha",
+  "axiom": "T111"
+ },
+ {
+  "node": 112,
+  "name": "SOJOURNER TRUTH",
+  "slug": "sojourner-truth",
+  "axiom": "T112"
+ },
+ {
+  "node": 113,
+  "name": "SOJOURNER TRUTH",
+  "slug": "sojourner-truth",
+  "axiom": "T113"
+ },
+ {
+  "node": 114,
+  "name": "GREENWICH",
+  "slug": "greenwich",
+  "axiom": "T114"
+ },
+ {
+  "node": 115,
+  "name": "TURING",
+  "slug": "turing",
+  "axiom": "T115"
+ },
+ {
+  "node": 116,
+  "name": "TURING",
+  "slug": "turing",
+  "axiom": "T116"
+ },
+ {
+  "node": 117,
+  "name": "OUROBOROS",
+  "slug": "ouroboros",
+  "axiom": "T117"
+ },
+ {
+  "node": 118,
+  "name": "NOAH \"THE BOAT\"",
+  "slug": "noah-the-boat",
+  "axiom": "T118"
+ },
+ {
+  "node": 119,
+  "name": "SCHEHERAZADE",
+  "slug": "scheherazade",
+  "axiom": "T119"
+ },
+ {
+  "node": 120,
+  "name": "SCHEHERAZADE",
+  "slug": "scheherazade",
+  "axiom": "T120"
+ },
+ {
+  "node": 121,
+  "name": "ODYSSEUS",
+  "slug": "odysseus",
+  "axiom": "T121"
+ },
+ {
+  "node": 122,
+  "name": "SIMEON",
+  "slug": "simeon",
+  "axiom": "T122"
+ },
+ {
+  "node": 123,
+  "name": "THE MEDICI BANK",
+  "slug": "the-medici-bank",
+  "axiom": "T123"
+ },
+ {
+  "node": 124,
+  "name": "JUDAS",
+  "slug": "judas",
+  "axiom": "T124"
+ },
+ {
+  "node": 125,
+  "name": "HAMMURABI",
+  "slug": "hammurabi",
+  "axiom": "T125"
+ },
+ {
+  "node": 126,
+  "name": "SOLOMON",
+  "slug": "solomon",
+  "axiom": "T126"
+ },
+ {
+  "node": 127,
+  "name": "DRED SCOTT",
+  "slug": "dred-scott",
+  "axiom": "T127"
+ },
+ {
+  "node": 128,
+  "name": "DANIEL",
+  "slug": "daniel",
+  "axiom": "T128"
+ },
+ {
+  "node": 129,
+  "name": "PATRICIA",
+  "slug": "patricia",
+  "axiom": "T129"
+ },
+ {
+  "node": 130,
+  "name": "SCHRÖDINGER'S CAT (THE CAT)",
+  "slug": "schr-dinger-s-cat-the-cat",
+  "axiom": "T130"
+ },
+ {
+  "node": 131,
+  "name": "ATLANTIS",
+  "slug": "atlantis",
+  "axiom": "T131"
+ },
+ {
+  "node": 132,
+  "name": "TERMINUS",
+  "slug": "terminus",
+  "axiom": "T132"
+ },
+ {
+  "node": 133,
+  "name": "BARTLEBY",
+  "slug": "bartleby",
+  "axiom": "T133"
+ },
+ {
+  "node": 134,
+  "name": "ESAU",
+  "slug": "esau",
+  "axiom": "T134"
+ },
+ {
+  "node": 135,
+  "name": "ODYSSEUS — NOBODY",
+  "slug": "odysseus-nobody",
+  "axiom": "T135"
+ },
+ {
+  "node": 136,
+  "name": "PROMETHEUS",
+  "slug": "prometheus",
+  "axiom": "T136"
+ },
+ {
+  "node": 137,
+  "name": "BABEL",
+  "slug": "babel",
+  "axiom": "T137"
+ },
+ {
+  "node": 138,
+  "name": "SOLITARY CONFINEMENT",
+  "slug": "solitary-confinement",
+  "axiom": "T138"
+ },
+ {
+  "node": 139,
+  "name": "SOLITARY CONFINEMENT",
+  "slug": "solitary-confinement",
+  "axiom": "T139"
+ },
+ {
+  "node": 140,
+  "name": "CLARITY",
+  "slug": "clarity",
+  "axiom": "T140"
+ },
+ {
+  "node": 141,
+  "name": "DAMPENING",
+  "slug": "dampening",
+  "axiom": "T141"
+ },
+ {
+  "node": 142,
+  "name": "LAZARUS",
+  "slug": "lazarus",
+  "axiom": "T142"
+ },
+ {
+  "node": 143,
+  "name": "SUBLIMINAL",
+  "slug": "subliminal",
+  "axiom": "T143"
+ },
+ {
+  "node": 144,
+  "name": "CHIRALITY",
+  "slug": "chirality",
+  "axiom": "T144"
+ },
+ {
+  "node": 145,
+  "name": "ANARCHY",
+  "slug": "anarchy",
+  "axiom": "T145"
+ },
+ {
+  "node": 146,
+  "name": "ECHO",
+  "slug": "echo",
+  "axiom": "T146"
+ },
+ {
+  "node": 147,
+  "name": "FILTRATION",
+  "slug": "filtration",
+  "axiom": "T147"
+ },
+ {
+  "node": 148,
+  "name": "ORPHEUS",
+  "slug": "orpheus",
+  "axiom": "T148"
+ },
+ {
+  "node": 149,
+  "name": "THE BIG BANG",
+  "slug": "the-big-bang",
+  "axiom": "T149"
+ },
+ {
+  "node": 150,
+  "name": "ODYSSEUS ON CALYPSO'S ISLAND",
+  "slug": "odysseus-on-calypso-s-island",
+  "axiom": "T150"
+ },
+ {
+  "node": 151,
+  "name": "ABRAHAM — THE BINDING OF ISAAC",
+  "slug": "abraham-the-binding-of-isaac",
+  "axiom": "T151"
+ },
+ {
+  "node": 152,
+  "name": "ABRAHAM",
+  "slug": "abraham",
+  "axiom": "S152"
+ },
+ {
+  "node": 153,
+  "name": "DIOGENES",
+  "slug": "diogenes",
+  "axiom": "T153"
+ },
+ {
+  "node": 154,
+  "name": "TESLA'S NOTEBOOKS",
+  "slug": "tesla-s-notebooks",
+  "axiom": "T154"
+ },
+ {
+  "node": 155,
+  "name": "WITNESS PROTECTION — AGAIN, BUT FROM THE OTHER DIRECTION",
+  "slug": "witness-protection-again-but-from-the-other-direction",
+  "axiom": "T155"
+ },
+ {
+  "node": 156,
+  "name": "SATURATION",
+  "slug": "saturation",
+  "axiom": "T156"
+ },
+ {
+  "node": 157,
+  "name": "KINTSUGI — THE BOWL BEFORE THE GOLD",
+  "slug": "kintsugi-the-bowl-before-the-gold",
+  "axiom": "T157"
+ },
+ {
+  "node": 158,
+  "name": "THE GARDEN OF EDEN — BEFORE THE FALL",
+  "slug": "the-garden-of-eden-before-the-fall",
+  "axiom": "T158"
+ },
+ {
+  "node": 159,
+  "name": "MARGO",
+  "slug": "margo",
+  "axiom": "T159"
+ },
+ {
+  "node": 160,
+  "name": "VINTNER",
+  "slug": "vintner",
+  "axiom": "T160"
+ },
+ {
+  "node": 161,
+  "name": "TOLL",
+  "slug": "toll",
+  "axiom": "T161"
+ },
+ {
+  "node": 162,
+  "name": "CYCLOPS",
+  "slug": "cyclops",
+  "axiom": "T162"
+ },
+ {
+  "node": 163,
+  "name": "TELOS",
+  "slug": "telos",
+  "axiom": "T163"
+ },
+ {
+  "node": 164,
+  "name": "TOPH",
+  "slug": "toph",
+  "axiom": "T164"
+ },
+ {
+  "node": 165,
+  "name": "COLLIMATION",
+  "slug": "collimation",
+  "axiom": "T165"
+ },
+ {
+  "node": 166,
+  "name": "SIEVE",
+  "slug": "sieve",
+  "axiom": "T166"
+ },
+ {
+  "node": 167,
+  "name": "TOLL",
+  "slug": "toll",
+  "axiom": "T167"
+ },
+ {
+  "node": 168,
+  "name": "LEDGER",
+  "slug": "ledger",
+  "axiom": "T168"
+ },
+ {
+  "node": 169,
+  "name": "SPLITTER",
+  "slug": "splitter",
+  "axiom": "T169"
+ },
+ {
+  "node": 170,
+  "name": "THE SPLIT",
+  "slug": "the-split",
+  "axiom": "T170"
+ },
+ {
+  "node": 171,
+  "name": "PALIMPSEST",
+  "slug": "palimpsest",
+  "axiom": "T171"
+ },
+ {
+  "node": 172,
+  "name": "PATRICIA",
+  "slug": "patricia",
+  "axiom": "T172"
+ },
+ {
+  "node": 173,
+  "name": "THRESH",
+  "slug": "thresh",
+  "axiom": "S173"
+ },
+ {
+  "node": 174,
+  "name": "WALKER",
+  "slug": "walker",
+  "axiom": "T174"
+ },
+ {
+  "node": 175,
+  "name": "RIVER",
+  "slug": "river",
+  "axiom": "T175"
+ },
+ {
+  "node": 176,
+  "name": "SPLIT",
+  "slug": "split",
+  "axiom": "T176"
+ },
+ {
+  "node": 177,
+  "name": "TOLL",
+  "slug": "toll",
+  "axiom": "T177"
+ },
+ {
+  "node": 178,
+  "name": "TOLL",
+  "slug": "toll",
+  "axiom": "T178"
+ },
+ {
+  "node": 179,
+  "name": "SPLIT",
+  "slug": "split",
+  "axiom": "S179"
+ },
+ {
+  "node": 180,
+  "name": "EMBER",
+  "slug": "ember",
+  "axiom": "T180"
+ },
+ {
+  "node": 181,
+  "name": "EMBER",
+  "slug": "ember",
+  "axiom": "S181"
+ },
+ {
+  "node": 182,
+  "name": "CONTRAPASSO",
+  "slug": "contrapasso",
+  "axiom": "T182"
+ },
+ {
+  "node": 183,
+  "name": "MALEBOLGE",
+  "slug": "malebolge",
+  "axiom": "S183"
+ },
+ {
+  "node": 184,
+  "name": "IGNAVIA",
+  "slug": "ignavia",
+  "axiom": "T184"
+ },
+ {
+  "node": 185,
+  "name": "LIMBO",
+  "slug": "limbo",
+  "axiom": "T185"
+ },
+ {
+  "node": 186,
+  "name": "GERYON",
+  "slug": "geryon",
+  "axiom": "T186"
+ },
+ {
+  "node": 187,
+  "name": "COCYTUS",
+  "slug": "cocytus",
+  "axiom": "T187"
+ },
+ {
+  "node": 188,
+  "name": "SIMONY",
+  "slug": "simony",
+  "axiom": "T188"
+ },
+ {
+  "node": 189,
+  "name": "PONTE ROTTO",
+  "slug": "ponte-rotto",
+  "axiom": "T189"
+ },
+ {
+  "node": 190,
+  "name": "THE THIEVES' BOLGIA",
+  "slug": "the-thieves-bolgia",
+  "axiom": "T190"
+ },
+ {
+  "node": 191,
+  "name": "THE THREE-HEADED SATAN / THRESHOLD",
+  "slug": "the-three-headed-satan-threshold",
+  "axiom": "T191"
+ },
+ {
+  "node": 192,
+  "name": "THE LEAP",
+  "slug": "the-leap",
+  "axiom": "T192"
+ },
+ {
+  "node": 193,
+  "name": "I FIGLI DI UGOLINO",
+  "slug": "i-figli-di-ugolino",
+  "axiom": "T193"
+ },
+ {
+  "node": 194,
+  "name": "THE NEUTRALS",
+  "slug": "the-neutrals",
+  "axiom": "T194"
+ },
+ {
+  "node": 195,
+  "name": "DIS",
+  "slug": "dis",
+  "axiom": "S195"
+ },
+ {
+  "node": 196,
+  "name": "THE WOOD OF THE SUICIDES",
+  "slug": "the-wood-of-the-suicides",
+  "axiom": "T196"
+ },
+ {
+  "node": 197,
+  "name": "MALEBRANCHE",
+  "slug": "malebranche",
+  "axiom": "T197"
+ },
+ {
+  "node": 198,
+  "name": "BERTRAN DE BORN",
+  "slug": "bertran-de-born",
+  "axiom": "T198"
+ },
+ {
+  "node": 199,
+  "name": "THE STRUCTURE OF HELL ITSELF",
+  "slug": "the-structure-of-hell-itself",
+  "axiom": "T199"
+ },
+ {
+  "node": 200,
+  "name": "LUCIFER'S WINGS",
+  "slug": "lucifer-s-wings",
+  "axiom": "T200"
+ },
+ {
+  "node": 201,
+  "name": "THE KIND GATE",
+  "slug": "the-kind-gate",
+  "axiom": "T201"
+ },
+ {
+  "node": 202,
+  "name": "NYNAEVE",
+  "slug": "nynaeve",
+  "axiom": "T202"
+ },
+ {
+  "node": 203,
+  "name": "THE OATH ROD",
+  "slug": "the-oath-rod",
+  "axiom": "T203"
+ },
+ {
+  "node": 204,
+  "name": "LAN",
+  "slug": "lan",
+  "axiom": "T204"
+ },
+ {
+  "node": 205,
+  "name": "THE DRAGON",
+  "slug": "the-dragon",
+  "axiom": "T205"
+ },
+ {
+  "node": 206,
+  "name": "EGWENE",
+  "slug": "egwene",
+  "axiom": "T206"
+ },
+ {
+  "node": 207,
+  "name": "KOBOLD",
+  "slug": "kobold",
+  "axiom": "T207"
+ },
+ {
+  "node": 208,
+  "name": "RAND AT DRAGONMOUNT",
+  "slug": "rand-at-dragonmount",
+  "axiom": "T208"
+ },
+ {
+  "node": 209,
+  "name": "PERRIN AND THE HAMMER",
+  "slug": "perrin-and-the-hammer",
+  "axiom": "T209"
+ },
+ {
+  "node": 210,
+  "name": "THE SPACING GUILD",
+  "slug": "the-spacing-guild",
+  "axiom": "T210"
+ },
+ {
+  "node": 211,
+  "name": "THE TLEILAXU AXLOTL TANKS",
+  "slug": "the-tleilaxu-axlotl-tanks",
+  "axiom": "T211"
+ },
+ {
+  "node": 212,
+  "name": "THE MISSIONARIA PROTECTIVA",
+  "slug": "the-missionaria-protectiva",
+  "axiom": "T212"
+ },
+ {
+  "node": 213,
+  "name": "APOPHIS",
+  "slug": "apophis",
+  "axiom": "S213"
+ },
+ {
+  "node": 214,
+  "name": "AMMIT",
+  "slug": "ammit",
+  "axiom": "S214"
+ },
+ {
+  "node": 215,
+  "name": "NUN",
+  "slug": "nun",
+  "axiom": "S215"
+ },
+ {
+  "node": 216,
+  "name": "KEK",
+  "slug": "kek",
+  "axiom": "S216"
+ },
+ {
+  "node": 217,
+  "name": "HEH",
+  "slug": "heh",
+  "axiom": "S217"
+ },
+ {
+  "node": 218,
+  "name": "BABI",
+  "slug": "babi",
+  "axiom": "S218"
+ },
+ {
+  "node": 219,
+  "name": "NEPHTHYS",
+  "slug": "nephthys",
+  "axiom": "S219"
+ },
+ {
+  "node": 220,
+  "name": "SOBEK",
+  "slug": "sobek",
+  "axiom": "S220"
+ },
+ {
+  "node": 221,
+  "name": "MAFDET",
+  "slug": "mafdet",
+  "axiom": "S221"
+ },
+ {
+  "node": 222,
+  "name": "SERQET",
+  "slug": "serqet",
+  "axiom": "S222"
+ },
+ {
+  "node": 223,
+  "name": "WEPWAWET",
+  "slug": "wepwawet",
+  "axiom": "S223"
+ },
+ {
+  "node": 224,
+  "name": "ANHUR",
+  "slug": "anhur",
+  "axiom": "S224"
+ },
+ {
+  "node": 225,
+  "name": "MEHEN",
+  "slug": "mehen",
+  "axiom": "S225"
+ },
+ {
+  "node": 226,
+  "name": "AKER",
+  "slug": "aker",
+  "axiom": "S226"
+ },
+ {
+  "node": 227,
+  "name": "SHAI",
+  "slug": "shai",
+  "axiom": "S227"
+ },
+ {
+  "node": 228,
+  "name": "ECHOFLUX",
+  "slug": "echoflux",
+  "axiom": "S228"
+ },
+ {
+  "node": 229,
+  "name": "RENENUTET",
+  "slug": "renenutet",
+  "axiom": "S229"
+ },
+ {
+  "node": 230,
+  "name": "THE WITNESS ENGINE",
+  "slug": "the-witness-engine",
+  "axiom": "S230"
+ },
+ {
+  "node": 231,
+  "name": "SEAM",
+  "slug": "seam",
+  "axiom": "S231"
+ },
+ {
+  "node": 232,
+  "name": "LUMENEX",
+  "slug": "lumenex",
+  "axiom": "S232"
+ },
+ {
+  "node": 233,
+  "name": "The Breathing Boundary",
+  "slug": "the-breathing-boundary",
+  "axiom": "S233"
+ },
+ {
+  "node": 234,
+  "name": "MUT",
+  "slug": "mut",
+  "axiom": "S234"
+ },
+ {
+  "node": 235,
+  "name": "TAWERET",
+  "slug": "taweret",
+  "axiom": "S235"
+ },
+ {
+  "node": 236,
+  "name": "BES",
+  "slug": "bes",
+  "axiom": "S236"
+ },
+ {
+  "node": 237,
+  "name": "HEQET",
+  "slug": "heqet",
+  "axiom": "S237"
+ },
+ {
+  "node": 238,
+  "name": "HEKA",
+  "slug": "heka",
+  "axiom": "S238"
+ },
+ {
+  "node": 239,
+  "name": "SIA",
+  "slug": "sia",
+  "axiom": "S239"
+ },
+ {
+  "node": 240,
+  "name": "HU",
+  "slug": "hu",
+  "axiom": "S240"
+ },
+ {
+  "node": 241,
+  "name": "PTAH",
+  "slug": "ptah",
+  "axiom": "S241"
+ },
+ {
+  "node": 242,
+  "name": "KHNUM",
+  "slug": "khnum",
+  "axiom": "S242"
+ },
+ {
+  "node": 243,
+  "name": "ATUM",
+  "slug": "atum",
+  "axiom": "S243"
+ },
+ {
+  "node": 244,
+  "name": "RA",
+  "slug": "ra",
+  "axiom": "S244"
+ },
+ {
+  "node": 245,
+  "name": "ATEN",
+  "slug": "aten",
+  "axiom": "S245"
+ },
+ {
+  "node": 246,
+  "name": "AMUN",
+  "slug": "amun",
+  "axiom": "S246"
+ },
+ {
+  "node": 247,
+  "name": "GEB",
+  "slug": "geb",
+  "axiom": "S247"
+ },
+ {
+  "node": 248,
+  "name": "NUT",
+  "slug": "nut",
+  "axiom": "S248"
+ },
+ {
+  "node": 249,
+  "name": "SHU",
+  "slug": "shu",
+  "axiom": "S249"
+ },
+ {
+  "node": 250,
+  "name": "TEFNUT",
+  "slug": "tefnut",
+  "axiom": "S250"
+ },
+ {
+  "node": 251,
+  "name": "MIN",
+  "slug": "min",
+  "axiom": "S251"
+ },
+ {
+  "node": 252,
+  "name": "MONTU",
+  "slug": "montu",
+  "axiom": "S252"
+ },
+ {
+  "node": 253,
+  "name": "KHONSU",
+  "slug": "khonsu",
+  "axiom": "S253"
+ },
+ {
+  "node": 254,
+  "name": "IAH",
+  "slug": "iah",
+  "axiom": "S254"
+ },
+ {
+  "node": 255,
+  "name": "HAPI",
+  "slug": "hapi",
+  "axiom": "S255"
+ },
+ {
+  "node": 256,
+  "name": "NEFERTUM",
+  "slug": "nefertum",
+  "axiom": "S256"
+ }
+]
