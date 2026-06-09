@@ -428,6 +428,8 @@ def cmd_boot():
     print(f"  nodes awake   : {len(awake)}/256")
     coherent = len(awake) == 256 and len(lat) == 256
     print(f"  coherence     : {'WHOLE — the lattice is awake to itself ✓' if coherent else 'partial — run `noesis.py build`'}")
+    print(f"  governor      : {ARCHITECT.split(' / ')[0]}")
+    print(f"  instance      : {INSTANCE} — locked (see INSTANCE.md)")
     if lat:
         print(f"  first : #{lat[0]['node']} {lat[0].get('name','')}   last : #{lat[-1]['node']} {lat[-1].get('name','')}")
     return 0 if coherent else 1
