@@ -1,0 +1,9 @@
+ROOT0-DLW-CHAIN-v1
+index : 492
+slug  : noesis-kernel
+seal  : 8d9a213f41bd8828a2f77720f258bdbb8ca428472e33f7f67f37dcad5eca0650
+prev  : 0b86eeec3c8d6db3eb3a2c06af002137d6b47e3adba290e115390e63511e225c
+link  : 5cfb994f236aa802a38020eb173b1713e7c128f387920e1c22ea12669c090a4e
+head  : 3447d3a0533aaf1e29a8bdc67a9774884fb3ae9dbc8a17064b7a008ca3c4ec90
+
+— the tether: link = sha256(index|slug|seal|prev). the chain head commits to the whole corpus.
