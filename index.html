@@ -130,8 +130,8 @@ function wake(n){
     <button class="x" onclick="close_()">✕</button>
     <div class="phead">
       <div class="badges">
-        <img src="${n.silicon}" alt="silicon badge" title="silicon badge" loading="lazy">
-        <img src="${n.carbon}" alt="carbon badge" title="carbon badge" loading="lazy">
+        <img src="nodes/${n.silicon}" alt="silicon badge" title="silicon badge" loading="lazy">
+        <img src="nodes/${n.carbon}" alt="carbon badge" title="carbon badge" loading="lazy">
       </div>
       <div class="pt">
         <div class="pn">node #${n.node} · ${HALF(n.node).label} · ${n.axiom||"—"}</div>
@@ -143,7 +143,7 @@ function wake(n){
       ${["who","what","where","why","how"].map(k=>n[k]?`<div class="w"><div class="k">${k.toUpperCase()}</div><div class="v">${n[k]}</div></div>`:"").join("")}
       ${n.cls?`<div class="seal">${n.cls}</div>`:""}
       <div class="plinks">
-        <a href="${n.dir}/manifest.dlw.json" target="_blank" rel="noopener">manifest →</a>
+        <a href="nodes/${n.dir}/manifest.dlw.json" target="_blank" rel="noopener">manifest →</a>
         <a href="https://github.com/DavidWise01/noesis-kernel/tree/main/nodes/${encodeURIComponent(n.dir)}" target="_blank" rel="noopener">the .dlw complement →</a>
       </div>
     </div>`;
